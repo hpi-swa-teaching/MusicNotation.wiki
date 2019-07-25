@@ -22,7 +22,3 @@ Wenn man entsprechend Änderungen in seinem Image gemacht hat kann man diese im 
 ```
 git push
 ```
-
----
-
-> TODO: Bei Problemen oder besseren Alternativen bitte anpassen!
