@@ -7,7 +7,7 @@ In order to archive a consistent code style we follow these general rules:
 - Choose descriptive names
 - Capitalize class names, global variables, pool dictionaries, and class variables
 - Use Camel-Case
-- Parameter-Names should start with a or an (e.g. aMNMusicObject)
+- Parameter-Names should start with a or an a (e.g. aMNMusicObject)
 - Do not use "magic numbers" in an expression
 
 ## Formatting
