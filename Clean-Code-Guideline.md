@@ -22,4 +22,3 @@ In order to archive a consistent code style we follow these general rules:
 ## Instance Variables
 
 - Only set and read instance variables by accessor methods
-- Accessor methods should have no other side effects, if you want side effects add an extra method, that calls the accessor and executes side effects
