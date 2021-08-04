@@ -1,24 +1,22 @@
 # Git Workflow
-Wir verwalten unser Git-Repo außerhalb von Squeak mit unseren gewohnten Git-Tools (z.B. auch mit SSH-Keys etc.).
-Und nutzen den Git-Browser in Squeak um durch das Repo zu navigieren, Commits in das Image zu laden und Änderungen als Commit zu speichern.
-Alle weiteren Git Aktionen erledigen wir außerhalb. Also insbesondere pullen und pushen von Änderungen.
+We use the Git-Browser of Squeak to navigate through the repository, to load commits into the image and to save changes as commits. Pulling and pushing changes can also be done outside of Squeak with the common Git-Tools.
 
-## Pullen
-Zunächst müssen alle aktuellen Änderungen geladen werden:
+## Pulling
+First we load new changes:
 ```
 git pull
 ```
 
 ## Branches
-Um auf einer remote Branch zu arbeiten müssen wir diese erst lokal auschecken (außerhalb):
+To work on a remote branch, we first have to check it out locally:
 ```
 git checkout <branch-name>
 ```
 
-Danach können wir auf diese Branch im Git-Browser (in Squeak) wechseln und die Objekte auschecken.
+Then we can change to this branch in the Git-Browser of Squeak and check out objects.
 
-## Commiten und pushen
-Wenn man entsprechend Änderungen in seinem Image gemacht hat kann man diese im Git-Browser commiten. Und ggf. außerhalb pushen:
+## Commit and push
+After making the changes in the image, they can be commited in the Git-Browser and then be pushed from outside:
 ```
 git push
 ```
